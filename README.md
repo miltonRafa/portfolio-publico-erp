@@ -1,6 +1,8 @@
-﻿# ERP Multiempresa
+# ERP Multiempresa
 
 Plataforma de gestão para pequenos negócios que reúne agenda, vendas, estoque e financeiro por empresa.
+
+![Painel do ERP com indicadores do dia e próximos atendimentos](media/screenshots/05-painel.png)
 
 ## Sobre
 
@@ -14,6 +16,32 @@ Uma oficina precisa organizar horários de atendimento. Um mercado precisa acomp
 - **WhatsApp.** O bot oferece fluxos de atendimento personalizáveis por empresa.
 
 ## Demonstração visual
+
+As capturas mostram o ERP em execução local. Os registros da área administrativa pertencem à empresa fictícia Barbearia Elite.
+
+### Agenda da equipe
+
+![Agenda administrativa com horários e filtro por profissional](media/screenshots/03-agenda.png)
+
+A recepção pode alternar entre lista, dia e semana, filtrar os atendimentos por profissional e abrir um novo agendamento.
+
+### Estoque de produtos
+
+![Aba de produtos do módulo de estoque](media/screenshots/04-estoque.png)
+
+A equipe consulta os produtos cadastrados e acessa as áreas de reposição e movimentações.
+
+### Primeiro acesso
+
+![Página inicial do ERP](media/screenshots/01-inicio.png)
+
+A página inicial apresenta o sistema e dá acesso ao cadastro da empresa.
+
+![Formulário de cadastro com seleção de plano e nicho](media/screenshots/02-cadastro.png)
+
+No cadastro, a empresa informa seus dados e escolhe o plano e o segmento de atuação.
+
+### Exemplo de agendamento
 
 Percurso ilustrativo de uma oficina que oferece revisão com hora marcada.
 
